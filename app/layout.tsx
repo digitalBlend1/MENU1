@@ -5,7 +5,7 @@ import "./globals.css";
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
 
 export const metadata: Metadata = {
-  title: "MENU1 — Hero section 41",
+  title: "Sabor — Cocina de autor",
   description: "Hero de restaurante con carrusel de platos y reseñas.",
 };
 
